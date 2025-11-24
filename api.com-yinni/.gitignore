@@ -1,0 +1,80 @@
+# IDE
+/.idea
+/.vscode
+
+# 依赖
+/vendor
+
+# 上传文件
+/public/image
+/public/storage
+
+# 日志和运行时
+*.log
+/runtime
+
+# 环境配置
+.env
+.user.ini
+
+# 压缩文件
+*.zip
+
+# =================== 文档文件 ===================
+# 排除所有 Markdown 文档
+*.md
+# 但保留主要的 README
+!README.md
+
+# =================== 测试文件 ===================
+# 测试 PHP 文件
+*test*.php
+*Test*.php
+check_*.php
+test_*.php
+compare_*.php
+
+# 测试 HTML 页面
+*test*.html
+daifu_test.html
+
+# =================== SQL 和数据库相关 ===================
+# 排除所有 SQL 文件
+*.sql
+# 但保留初始化 SQL
+!sqldata/init.sql
+!sqldata/init/*.sql
+
+# =================== Excel 文件 ===================
+*.xlsx
+*.xls
+
+# =================== 脚本和工具 ===================
+# 修复和迁移脚本
+scripts/fix_*.sh
+scripts/migrate_*.sh
+scripts/*_backup.sh
+
+# 临时脚本
+monitor_*.php
+generate_*.php
+disable_*.sh
+optimize_*.sh
+
+# =================== 临时和备份文件 ===================
+*.backup
+*.bak
+*.tmp
+*.old
+*copy.php
+*.phpback
+
+# =================== API 文档（可选） ===================
+public/api/*_docs.html
+
+# =================== 数据库迁移文件 ===================
+database/migrations/*.sql
+
+# =================== 其他 ===================
+# 状态检查相关
+tatus

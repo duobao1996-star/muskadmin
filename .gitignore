@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 依赖目录
+node_modules/
+vendor/
+
+# 数据库文件
+*.sql
+!api.com-yinni/sqldata/init.sql
+!api.com-yinni/sqldata/init/*.sql
+
+# 临时文件
+*.tmp
+*.log
+*.bak
+*.backup
+
+# 环境配置
+.env
+.env.local
+.user.ini
+
+# 系统文件
+musk.sql
+
+# 构建产物
+dist/
+build/
+

@@ -1,0 +1,14 @@
+# Test files
+tests/
+jest.config.js
+
+# Documentation files
+README*.md
+LICENSE
+
+# Temporary files
+temp.txt
+dist.zip
+
+# Mock data (if not needed in production)
+mock/

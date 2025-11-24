@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="renderer" content="webkit">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <link rel="icon" href="<%= BASE_URL %>favicon.svg" type="image/svg+xml">
+    <title><%= webpackConfig.name %></title>
+    
+    <!-- CDN资源 - 生产环境 -->
+    <% if (process.env.NODE_ENV === 'production') { %>
+    <!-- Element UI CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/element-ui@2.15.14/lib/theme-chalk/index.css">
+    <% } %>
+  </head>
+  <body>
+    <div id="app"></div>
+    
+    <!-- CDN资源 - 生产环境 -->
+    <% if (process.env.NODE_ENV === 'production') { %>
+    <!-- Vue.js -->
+    <script src="https://unpkg.com/vue@2.6.14/dist/vue.min.js"></script>
+    <!-- Vue Router -->
+    <script src="https://unpkg.com/vue-router@3.5.4/dist/vue-router.min.js"></script>
+    <!-- Vuex -->
+    <script src="https://unpkg.com/vuex@3.6.2/dist/vuex.min.js"></script>
+    <!-- Axios -->
+    <script src="https://unpkg.com/axios@0.27.2/dist/axios.min.js"></script>
+    <!-- Element UI -->
+    <script src="https://unpkg.com/element-ui@2.15.14/lib/index.js"></script>
+    <!-- Moment.js -->
+    <script src="https://unpkg.com/moment@2.29.4/min/moment.min.js"></script>
+    <% } %>
+    
+    <!-- built files will be auto injected -->
+  </body>
+</html>
